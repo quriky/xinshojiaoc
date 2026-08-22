@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f7f9fc">
+  <meta name="description" content="RanClaw 帮助中心：新手教程、功能介绍、使用指南和版本更新。">
+  <title>RanClaw 帮助中心</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="RanClaw 帮助中心首页"><span class="brand-mark">R</span><span>RanClaw</span></a>
+    <nav aria-label="主导航">
+      <a href="#start">新手教程</a><a href="#features">功能介绍</a><a href="#guides">使用指南</a><a href="#updates">版本更新</a>
+    </nav>
+    <button class="menu-button" aria-label="打开菜单" aria-expanded="false">菜单</button>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">RANCLAW HELP CENTER</span>
+        <h1>让 AI 真正<br><em>帮你把事做完</em></h1>
+        <p>从第一次打开 RanClaw，到选择助手、学习技能并完成真实任务。这里会陪你一步一步上手。</p>
+        <div class="hero-actions"><a class="button primary" href="#start">从新手教程开始</a><a class="button ghost" href="#features">探索核心功能</a></div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="orb orb-a"></div><div class="orb orb-b"></div>
+        <div class="assistant-card"><span class="pulse"></span><small>你的 AI 助手已就绪</small><strong>今天想完成什么？</strong><div class="chips"><span>整理文件</span><span>创作内容</span><span>分析数据</span></div></div>
+      </div>
+    </section>
+
+    <section class="quick-grid" aria-label="快速导航">
+      <a href="#start"><b>01</b><span><strong>新手教程</strong><small>3 步完成第一次任务</small></span></a>
+      <a href="#features"><b>02</b><span><strong>功能介绍</strong><small>认识助手、技能和市场</small></span></a>
+      <a href="#guides"><b>03</b><span><strong>使用指南</strong><small>选对助手与模型</small></span></a>
+      <a href="#updates"><b>04</b><span><strong>版本更新</strong><small>下载 RanClaw 1.6.5</small></span></a>
+    </section>
+
+    <section id="start" class="section">
+      <div class="section-heading"><div><span class="eyebrow">GET STARTED</span><h2>第一次使用，从这里开始</h2></div><p>不用先研究所有功能。完成一次真实任务，你会更快理解 RanClaw。</p></div>
+      <div id="starter-list" class="cards three"></div>
+    </section>
+
+    <section id="features" class="section tinted">
+      <div class="section-heading"><div><span class="eyebrow">FEATURES</span><h2>不只会聊天，更能参与任务</h2></div><p>4 篇功能介绍带你认识 RanClaw 的工作方式；每篇都已预留视频位置。</p></div>
+      <div id="feature-list" class="cards two"></div>
+    </section>
+
+    <section id="guides" class="section">
+      <div class="section-heading"><div><span class="eyebrow">GUIDES</span><h2>把选择变简单</h2></div><p>先看你要做什么，再选合适的助手和模型。这里会持续增加新的指南。</p></div>
+      <div id="guide-list" class="cards two"></div>
+    </section>
+
+    <section id="updates" class="section download-section">
+      <div class="release-copy"><span class="eyebrow">LATEST RELEASE</span><div class="version-row"><h2>RanClaw 1.6.5</h2><span>最新版本</span></div><p>选择与你的电脑匹配的版本。下载链接请复制到浏览器地址栏打开，再按提示下载安装。</p><ul><li>Windows：适用于 Windows 10 / 11</li><li>Mac Intel：适用于 Intel 芯片 Mac</li><li>Mac ARM：适用于 Apple 芯片（M1/M2/M3/M4）Mac</li></ul><p class="download-note">如果点击后没有开始下载，请使用“复制链接”，粘贴到浏览器中打开。</p></div>
+      <div id="download-list" class="download-list"></div>
+    </section>
+  </main>
+
+  <footer><div class="brand"><span class="brand-mark">R</span><span>RanClaw</span></div><p>带你点燃 AI 新技能</p><a href="#home">回到顶部 ↑</a></footer>
+
+  <dialog id="article-dialog" aria-labelledby="article-title"><button class="close" aria-label="关闭文章">×</button><article id="article-content"></article></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="assets/js/content.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
